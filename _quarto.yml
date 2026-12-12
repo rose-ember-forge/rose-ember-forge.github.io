@@ -46,6 +46,7 @@ format:
             }
           } catch (e) {}
         </script>
+        <script data-goatcounter="https://rosario-corazon.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
     include-after-body:
       text: |
         <script src="/assets/intro.js"></script>
