@@ -6,6 +6,7 @@ project:
     - assets/effects.js
     - assets/intro.js
     - assets/layout.js
+    - google8ff5a1137e2a9d2d.html
 
 website:
   title: "Raghunandan's Portfolio"
