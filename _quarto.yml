@@ -7,6 +7,7 @@ project:
     - assets/intro.js
     - assets/layout.js
     - google8ff5a1137e2a9d2d.html
+    - assets/forecast.js
 
 website:
   title: "Raghunandan's Portfolio"
@@ -52,6 +53,7 @@ format:
         <script src="/assets/intro.js"></script>
         <script src="/assets/effects.js"></script>
         <script src="/assets/layout.js"></script>
+        <script src="/assets/forecast.js"></script>
     toc: false
     anchor-sections: false
     page-layout: full

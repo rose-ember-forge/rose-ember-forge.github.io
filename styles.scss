@@ -74,6 +74,10 @@ h2 { border-bottom: 0 !important; }
   h3 { font-size: 1.2rem; font-weight: 700; margin: .4rem 0 .6rem; color: $heading; }
   p { color: $grey-light; font-size: .97rem; margin-bottom: .8rem; }
   .card-links { margin-top: auto; display: flex; gap: 1rem; font-weight: 600; font-size: .95rem; }
+  // Under the dashboard link: says up front that a sleeping Streamlit app takes a moment
+  .wake-note { display: block; color: $grey-mid; font-size: .8rem; margin-top: .35rem; }
+  p:has(> .wake-note) { margin-bottom: 0; }
+  .card-links p { margin: 0; }
   img { border-radius: 6px; margin-bottom: .6rem; border: 1px solid $line; }
 }
 .status {
@@ -87,6 +91,18 @@ h2 { border-bottom: 0 !important; }
 .tag {
   font-size: .78rem; color: $grey-mid; background: $ink;
   border: 1px solid $line; padding: .12rem .5rem; border-radius: 4px;
+}
+
+// Live forecast chart on the electricity card (assets/forecast.js)
+.live-forecast {
+  margin: 0 0 1rem; padding: .6rem .7rem .5rem; border: 1px solid $line; border-radius: 6px; background: $ink;
+  .lf-head { font-family: $font-family-monospace; font-size: .74rem; letter-spacing: .04em; text-transform: uppercase; color: $red-soft; }
+  svg { display: block; width: 100%; height: auto; margin: .3rem 0 .15rem; overflow: visible; touch-action: pan-y; }
+  .lf-band { fill: rgba($red, .18); }
+  .lf-line { fill: none; stroke: $red; stroke-width: 2; vector-effect: non-scaling-stroke; }
+  .lf-dot { fill: $red; }
+  .lf-axis { font-family: $font-family-monospace; font-size: 9px; fill: $grey-mid; }
+  .lf-note { font-size: .82rem; color: $grey-mid; min-height: 1.2em; }
 }
 
 // ---------- Earlier work ----------
