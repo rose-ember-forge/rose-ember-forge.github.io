@@ -67,8 +67,11 @@ platforms and generative AI have replaced the old statistics toolkit; SQL stays 
 :::
 
 ::: {.card-links}
+[Live dashboard ↗](https://swedish-data-skills.streamlit.app/){target="_blank" rel="noopener"}
+
 [Code on GitHub →](https://github.com/rose-ember-forge/Skill-Trends-in-Data-Jobs-in-Sweden)
 :::
+[First load can take about 30 seconds while the dashboard wakes up.]{.wake-note}
 :::
 
 ::: {.card-project}
@@ -87,8 +90,11 @@ A LightGBM model makes SL's own live delay predictions 25% more accurate.
 :::
 
 ::: {.card-links}
+[Live dashboard ↗](https://sl-delays.streamlit.app/){target="_blank" rel="noopener"}
+
 [Code on GitHub →](https://github.com/rose-ember-forge/SL-Delays)
 :::
+[First load can take about 30 seconds while the dashboard wakes up.]{.wake-note}
 :::
 
 ::: {.card-project}
@@ -102,13 +108,20 @@ Hourly day-ahead price forecasts for SE3, back-tested on a full year using only 
 noon auction. Averaging a Lasso model (LEAR) and LightGBM with weather forecasts cuts the error by 44%
 against the standard benchmark. A daily GitHub Action makes and scores a live forecast.
 
+```{=html}
+<div class="live-forecast" hidden></div>
+```
+
 ::: {.tags}
 [Python]{.tag} [LightGBM]{.tag} [Lasso]{.tag} [Time series]{.tag} [Conformal intervals]{.tag} [DuckDB / SQL]{.tag} [Streamlit]{.tag}
 :::
 
 ::: {.card-links}
+[Live dashboard ↗](https://se3-price-forecast.streamlit.app/){target="_blank" rel="noopener"}
+
 [Code on GitHub →](https://github.com/rose-ember-forge/Forecasting-Electricity-Prices-in-Stockholm)
 :::
+[First load can take about 30 seconds while the dashboard wakes up.]{.wake-note}
 :::
 
 
