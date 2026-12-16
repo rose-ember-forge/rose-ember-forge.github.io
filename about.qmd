@@ -1,7 +1,0 @@
----
-pagetitle: "Raghunandan's Portfolio"
-title: "About"
-description: "Background, skills and CV of Raghunandan Rajkumar."
----
-
-The About section now lives on the [home page](index.qmd#about).

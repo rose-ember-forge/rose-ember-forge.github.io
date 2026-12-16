@@ -1,7 +1,0 @@
----
-pagetitle: "Raghunandan's Portfolio"
-title: "Contact"
-description: "How to reach Raghunandan Rajkumar."
----
-
-Contact details now live at the end of the [home page](index.qmd#contact).

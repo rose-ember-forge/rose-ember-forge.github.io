@@ -10,11 +10,13 @@ project:
     - assets/forecast.js
 
 website:
-  title: "Raghunandan's Portfolio"
+  title: "Raghunandan Rajkumar · Data Scientist"
   description: "Data scientist and analyst in Stockholm. Python, SQL, machine learning and clear reporting."
   site-url: "https://rose-ember-forge.github.io"
   favicon: assets/favicon.png
   open-graph: true
+  twitter-card: true
+  search: false
   navbar:
     title: "Raghunandan Rajkumar"
     left:
@@ -35,8 +37,11 @@ format:
       light: [flatly, theme-light.scss, styles.scss]
     include-in-header:
       text: |
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Alegreya+SC:wght@500&display=swap">
         <script>
-          // About and Contact moved onto the home page; send old links there
+          // About and Contact moved onto the home page; old links land on 404.html, which sends them there
           var movedPage = location.pathname.match(/\/(about|contact)\.html$/);
           if (movedPage) location.replace("./#" + movedPage[1]);
           document.documentElement.classList.add("nav-auto");

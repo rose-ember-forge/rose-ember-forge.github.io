@@ -16,13 +16,14 @@ $glow-alpha: .24;
 $body-bg:    $bg;
 $body-color: $grey-light;
 $primary:    $red;
-$link-color: $red;
+$link-color: $red-soft;  // #d7263d on black is 4.0:1, under the 4.5:1 AA minimum
 $navbar-bg:  $bg;
 $navbar-fg:  $grey-light;
 $navbar-hl:  $red;
 $footer-bg:  $bg;
 $footer-fg:  $grey-mid;
 $headings-color: $heading;
+$web-font-path: false;  // skip the theme's Lato download, IBM Plex is loaded in _quarto.yml
 $font-family-sans-serif: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 $headings-font-family: "IBM Plex Serif", Georgia, serif;
 $headings-font-weight: 600;

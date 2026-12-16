@@ -1,5 +1,4 @@
 /*-- scss:rules --*/
-@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600;700&family=IBM+Plex+Mono:wght@400;500&family=Alegreya+SC:wght@500&display=swap");
 
 .navbar { border-bottom: 1px solid $line; }
 .navbar-title { font-weight: 700; letter-spacing: .01em; }
@@ -19,7 +18,7 @@ a:hover { color: $red-soft; }
     border: 3px solid $red; flex-shrink: 0; background: $panel;
   }
   h1 { font-size: 2.6rem; font-weight: 800; margin: 0 0 .25rem; border: 0; }
-  .role { color: $red; font-weight: 600; font-size: 1.15rem; margin-bottom: 1rem; }
+  .role { color: $link-color; font-weight: 600; font-size: 1.15rem; margin-bottom: 1rem; }
   .pitch { font-size: 1.08rem; color: $grey-light; max-width: 640px; }
   .pitch p { margin-bottom: .6rem; }
   @media (max-width: 720px) {
@@ -74,6 +73,7 @@ h2 { border-bottom: 0 !important; }
   h3 { font-size: 1.2rem; font-weight: 700; margin: .4rem 0 .6rem; color: $heading; }
   p { color: $grey-light; font-size: .97rem; margin-bottom: .8rem; }
   .card-links { margin-top: auto; display: flex; gap: 1rem; font-weight: 600; font-size: .95rem; }
+  .card-links a { display: inline-block; padding: .3rem 0; }  // tap target of at least 24px
   // Under the dashboard link: says up front that a sleeping Streamlit app takes a moment
   .wake-note { display: block; color: $grey-mid; font-size: .8rem; margin-top: .35rem; }
   p:has(> .wake-note) { margin-bottom: 0; }
@@ -266,6 +266,7 @@ body.home .hero {
   padding: 2.5rem 0 6.5rem; border-bottom: 0; position: relative;
   img.avatar { width: clamp(170px, 26vh, 260px); height: clamp(170px, 26vh, 260px); }
   .pitch { margin: 0 auto; text-align: center; }
+  .hero-actions { justify-content: center; }
   .hero-actions > p { justify-content: center; }
 }
 body.home .hero > p { display: flex; justify-content: center; }
