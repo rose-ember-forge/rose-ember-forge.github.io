@@ -1,4 +1,5 @@
-// Intro: an ECG trace with three heartbeats about a second apart, the three mottos, then the page.
+// Intro: an ECG trace with three quick heartbeats, the three mottos, then the page (about 2.5 s).
+// The replay keeps the slower, resting pace (heartbeats about a second apart).
 // playIntro(done) builds the overlay, plays it once and calls done() when it is gone.
 // playIntro(done, true) is the replay: the curtain falls, the heartbeat loops and any click or key raises it.
 (function () {
@@ -44,7 +45,9 @@
 
     // Timeline in seconds: the trace crosses the screen in DRAW, mottos appear at MOTTO, then EXIT.
     // The replay then wipes the trace away from left to right over FADE before sweeping again.
-    var DRAW = 3.3, MOTTO = [0.95, 1.55, 2.15], EXIT = 3.45, FADE = 1.2;
+    var DRAW = 2.0, MOTTO = [0.45, 0.8, 1.15], EXIT = 2.05, FADE = 1.2, LIFT = 0.5;
+    if (hold) { DRAW = 3.3; MOTTO = [0.95, 1.55, 2.15]; EXIT = 3.45; LIFT = 0.6; }
+    root.style.transitionDuration = LIFT + "s, .25s";  // curtain (transform), then skip fade (opacity)
     var start = null, raf = 0, leaving = false;
 
     // Show the mottos only once their font has arrived (or after 2 s at most), so they never swap fonts mid-fade
@@ -99,7 +102,7 @@
         window.removeEventListener("resize", size);
         root.remove();
         if (done) done();
-      }, still ? 0 : skipped ? 260 : 650);
+      }, still ? 0 : skipped ? 260 : LIFT * 1000 + 50);
     }
     function onKey(e) { if (!e.repeat) leave(false); }
     function onClick(e) { e.preventDefault(); e.stopPropagation(); leave(false); }
