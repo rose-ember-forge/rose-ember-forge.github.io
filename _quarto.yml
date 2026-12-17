@@ -10,7 +10,7 @@ project:
     - assets/forecast.js
 
 website:
-  title: "Raghunandan Rajkumar · Data Scientist"
+  title: "Raghunandan Rajkumar | Data Scientist"
   description: "Data scientist and analyst in Stockholm. Python, SQL, machine learning and clear reporting."
   site-url: "https://rose-ember-forge.github.io"
   favicon: assets/favicon.png
