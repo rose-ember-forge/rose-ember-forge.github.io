@@ -31,6 +31,7 @@ Physicist turned data scientist. I take messy, real-world data and get clear and
 
 I work in Python and SQL, build models with scikit-learn and PyTorch, and report in Power BI and
 Streamlit.  
+
 MSc in AI for Health from Stockholm University (2026).  
 English (C1) and Swedish (B1/B2).
 :::
