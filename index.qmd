@@ -27,7 +27,6 @@ include-in-header:
 
 ::: {.pitch}
 Physicist turned data scientist. I take messy, real-world data and get clear and meaningful answers to important questions.  
-Check out the Projects section to see my work.
 
 I work in Python and SQL, build models with scikit-learn and PyTorch, and report in Power BI and
 Streamlit.  
@@ -48,25 +47,6 @@ English (C1) and Swedish (B1/B2).
 ## Projects {#projects .section-title}
 
 ::: {.cards}
-
-::: {.card-project}
-![](assets/themeforge_card.png){loading="lazy" fig-alt="ThemeForge logo: a purple slide resting on a black anvil, next to the name ThemeForge in a dark serif font, with a large faded copy of the anvil behind it"}
-[Ongoing]{.status .ongoing}
-
-### [ThemeForge](https://rose-ember-forge.github.io/ThemeForge/){target="_blank" rel="noopener"}
-
-A collection of modern themes for LaTeX beamer. The themes are free for use and open source, with LPPL license.
-
-::: {.tags}
-[LaTeX]{.tag} [HTML]{.tag} [CSS]{.tag} [JS]{.tag} 
-
-[In progress]{.tag}
-:::
-::: {.card-links}
-[Code on GitHub →](https://github.com/rose-ember-forge/ThemeForge){data-goatcounter-click="code-ThemeForge"}
-:::
-
-:::
 
 ::: {.card-project}
 ![](assets/skill-trends.png){loading="lazy" fig-alt="Biggest risers and fallers among skills in Swedish data job ads"}
@@ -91,6 +71,51 @@ platforms and generative AI have replaced the old statistics toolkit; SQL stays 
 :::
 
 ::: {.card-project}
+```{=html}
+<div class="live-forecast" hidden></div>
+```
+
+[Finished]{.status .done}
+
+### Forecasting tomorrow's electricity price in Stockholm
+
+Hourly day-ahead price forecasts for SE3, back-tested on a full year using only what was known before the
+noon auction. Averaging a Lasso model (LEAR) and LightGBM with weather forecasts cuts the error by 44%
+against the standard benchmark. A daily GitHub Action makes and scores a live forecast.
+
+
+::: {.tags}
+[Python]{.tag} [LightGBM]{.tag} [Lasso]{.tag} [Time series]{.tag} [Conformal intervals]{.tag} [DuckDB / SQL]{.tag} [Streamlit]{.tag}
+:::
+
+::: {.card-links}
+[Live dashboard ↗](https://se3-price-forecast.streamlit.app/){target="_blank" rel="noopener" data-goatcounter-click="dashboard-se3-price-forecast"}
+
+[Code on GitHub →](https://github.com/rose-ember-forge/Forecasting-Electricity-Prices-in-Stockholm){data-goatcounter-click="code-Forecasting-Electricity-Prices-in-Stockholm"}
+:::
+[First load can take about 30 seconds while the dashboard wakes up.]{.wake-note}
+:::
+
+::: {.card-project}
+![](assets/themeforge_card.png){loading="lazy" fig-alt="ThemeForge logo: a purple slide resting on a black anvil, next to the name ThemeForge in a dark serif font, with a large faded copy of the anvil behind it"}
+[Ongoing]{.status .ongoing}
+
+### [ThemeForge](https://rose-ember-forge.github.io/ThemeForge/){target="_blank" rel="noopener"}
+
+A collection of modern themes for LaTeX beamer. The themes are free for use and open source, with LPPL license.
+
+::: {.tags}
+[LaTeX]{.tag} [HTML]{.tag} [CSS]{.tag} [JS]{.tag} 
+
+[In progress]{.tag}
+:::
+::: {.card-links}
+[Code on GitHub →](https://github.com/rose-ember-forge/ThemeForge){data-goatcounter-click="code-ThemeForge"}
+:::
+
+:::
+
+::: {.card-project}
 ![](assets/sl-delays.png){loading="lazy" fig-alt="Model comparison: SL plus history has a mean error of 67 seconds against 89 seconds for SL's own live prediction"}
 
 [Finished]{.status .done}
@@ -109,33 +134,6 @@ A LightGBM model makes SL's own live delay predictions 25% more accurate.
 [Live dashboard ↗](https://sl-delays.streamlit.app/){target="_blank" rel="noopener" data-goatcounter-click="dashboard-sl-delays"}
 
 [Code on GitHub →](https://github.com/rose-ember-forge/SL-Delays){data-goatcounter-click="code-SL-Delays"}
-:::
-[First load can take about 30 seconds while the dashboard wakes up.]{.wake-note}
-:::
-
-::: {.card-project}
-![](assets/electricity-forecast.png){loading="lazy" fig-alt="Model comparison: averaging LEAR and LightGBM cuts the forecast error by 44% against the naive benchmark"}
-
-[Finished]{.status .done}
-
-### Forecasting tomorrow's electricity price in Stockholm
-
-Hourly day-ahead price forecasts for SE3, back-tested on a full year using only what was known before the
-noon auction. Averaging a Lasso model (LEAR) and LightGBM with weather forecasts cuts the error by 44%
-against the standard benchmark. A daily GitHub Action makes and scores a live forecast.
-
-```{=html}
-<div class="live-forecast" hidden></div>
-```
-
-::: {.tags}
-[Python]{.tag} [LightGBM]{.tag} [Lasso]{.tag} [Time series]{.tag} [Conformal intervals]{.tag} [DuckDB / SQL]{.tag} [Streamlit]{.tag}
-:::
-
-::: {.card-links}
-[Live dashboard ↗](https://se3-price-forecast.streamlit.app/){target="_blank" rel="noopener" data-goatcounter-click="dashboard-se3-price-forecast"}
-
-[Code on GitHub →](https://github.com/rose-ember-forge/Forecasting-Electricity-Prices-in-Stockholm){data-goatcounter-click="code-Forecasting-Electricity-Prices-in-Stockholm"}
 :::
 [First load can take about 30 seconds while the dashboard wakes up.]{.wake-note}
 :::
@@ -163,7 +161,7 @@ against the standard benchmark. A daily GitHub Action makes and scores a live fo
 ## About {#about .section-title .narrow}
 
 I'm looking for **Data Scientist** and
-**Data Analyst** roles in Stockholm and elsewhere in Sweden.
+**Data Analyst** roles in Stockholm, Göteborg, or elsewhere in Sweden.
 
 My background is research: three years modelling biological neural networks with deep learning, a
 published paper on emotion recognition from EEG, and a master's thesis on physics-informed neural networks
@@ -220,7 +218,7 @@ English (C1) · Swedish (B1/B2) · Kannada · Malayalam · Hindi
 
 ## Contact {#contact .section-title .contact-footer}
 
-I'm open to Data Scientist and Data Analyst roles in Stockholm and across Sweden.
+I'm open to Data Scientist and Data Analyst roles Sweden.
 The fastest way to reach me is email.
 
 ```{=html}
