@@ -2,18 +2,19 @@
 pagetitle: "Raghunandan Rajkumar · Data Scientist"
 description: "Data scientist and analyst in Stockholm. Python, SQL, machine learning and clear reporting."
 body-classes: home
-include-in-header:
-  text: |
-    <script type="application/ld+json">
-    {"@context": "https://schema.org", "@type": "Person", "name": "Raghunandan Rajkumar",
-     "jobTitle": "Data Scientist", "url": "https://rose-ember-forge.github.io/",
-     "image": "https://rose-ember-forge.github.io/assets/avatar.png",
-     "address": {"@type": "PostalAddress", "addressLocality": "Stockholm", "addressCountry": "SE"},
-     "alumniOf": {"@type": "CollegeOrUniversity", "name": "Stockholm University"},
-     "knowsAbout": ["Data science", "Machine learning", "Python", "SQL", "Time series forecasting"],
-     "sameAs": ["https://www.linkedin.com/in/raghunandan-rajkumar", "https://github.com/rose-ember-forge"]}
-    </script>
 ---
+
+```{=html}
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "Person", "name": "Raghunandan Rajkumar",
+ "jobTitle": "Data Scientist", "url": "https://rose-ember-forge.github.io/",
+ "image": "https://rose-ember-forge.github.io/assets/avatar.png",
+ "address": {"@type": "PostalAddress", "addressLocality": "Stockholm", "addressCountry": "SE"},
+ "alumniOf": {"@type": "CollegeOrUniversity", "name": "Stockholm University"},
+ "knowsAbout": ["Data science", "Machine learning", "Python", "SQL", "Time series forecasting"],
+ "sameAs": ["https://www.linkedin.com/in/raghunandan-rajkumar", "https://github.com/rose-ember-forge"]}
+</script>
+```
 
 ::: {.hero}
 <button class="avatar-btn" type="button" aria-label="Replay the intro">
